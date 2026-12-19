@@ -1,4 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=180&section=header&text=Pierre%20Ch%C3%A9n%C3%A9&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=CTO%20hands-on%20%C2%B7%20Python%2FDjango%20orient%C3%A9%20produit&descAlignY=58&descSize=18" width="100%" alt="Pierre Chéné · CTO hands-on · Python/Django orienté produit"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Pierre Chéné · CTO hands-on · Python/Django orienté produit · downtime divisé par 10 chez Toha · +15 k€ de CA généré pour un client · 5/5 sur Malt">
+</picture>
  
 **CTO hands-on · Développeur Python/Django orienté produit** · Nantes · 100 % remote
  
